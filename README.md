@@ -16,7 +16,7 @@
 | :--- | :--- | :--- |
 | 第 1 週<br>雙平台與文件 | 📄 [**第 1 節：雙平台工作流**](./01_雙平台工作流/README.md)<br>OneDrive／Drive、檔案整理、分享與權限、格式互轉<br>📄 [**第 2 節：Word／Docs**](./02_Word與Docs/README.md)<br>樣式、目錄、長文件、協作註解、AI 寫作與改寫 | 個人雲端資料夾結構＋分享權限檢查表<br>一份套好樣式的正式文件範本 |
 | 第 2 週<br>試算表 | 📊 [**第 3 節：Excel／Sheets 一**](./03_Excel與Sheets一/README.md)<br>公式、篩選排序、條件格式、樞紐分析入門<br>📊 [**第 4 節：Excel／Sheets 二**](./04_Excel與Sheets二/README.md)<br>資料清理、圖表、匯入外部資料 | 一張能自動彙總的業務報表<br>一份清理前後對照的資料檔＋圖表頁 |
-| 第 3 週<br>簡報與會議溝通 | 📑 [**第 5 節：PowerPoint／Slides**](./05_PowerPoint與Slides/README.md)<br>版型母片、圖表簡報、AI 生成簡報草稿再人工修<br>📧 **第 6 節：Outlook／Gmail、Calendar、Teams／Meet**<br>信件範本、會議邀請、會議紀錄整理 | 一份 6–8 頁工作簡報範本<br>信件範本庫＋會議紀錄範本 |
+| 第 3 週<br>簡報與會議溝通 | 📑 [**第 5 節：PowerPoint／Slides**](./05_PowerPoint與Slides/README.md)<br>版型母片、圖表簡報、AI 生成簡報草稿再人工修<br>📧 [**第 6 節：Outlook／Gmail、Calendar、Teams／Meet**](./06_信件行事曆與會議/README.md)<br>信件範本、會議邀請、會議紀錄整理 | 一份 6–8 頁工作簡報範本<br>信件範本庫＋會議紀錄範本 |
 | 第 4 週<br>表單、待辦與 AI | 🗂️ **第 7 節：Forms、OneNote／Keep、To Do／Tasks**<br>收資料與管理待辦<br>🤖 **第 8 節：Copilot／Gemini 實戰**<br>文件摘要、試算表分析、會議整理、提示詞寫法 | 一張可用的報名／回報表單，結果自動進試算表<br>個人提示詞清單 |
 | 第 5 週<br>自動化與期末專案 | ⚙️ **第 9 節：自動化**<br>Power Automate 概念對照 Google Apps Script；批次產生文件、自動寄信<br>🎓 **第 10 節：期末整合專案**<br>Forms 收資料 → Sheets 整理 → Docs 產文件 → Gmail 寄出 → Calendar 建提醒 | 一支能跑的 Apps Script：依名單批次產生文件<br>一條完整、可帶回工作崗位用的自動化流程 |
 
